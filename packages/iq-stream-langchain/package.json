@@ -71,7 +71,7 @@
     "@langchain/core": "1.4.1",
     "@langchain/langgraph": "1.7.4",
     "@neuron-core/iq-stream": "^0.1.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "ai": "7.0.172",
     "esbuild": "0.28.2",
     "langchain": "1.6.6",

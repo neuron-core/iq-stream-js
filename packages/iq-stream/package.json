@@ -92,7 +92,7 @@
     "@arethetypeswrong/cli": "0.18.5",
     "@neuron-core/streaming": "0.3.0",
     "@rollup/plugin-node-resolve": "16.0.3",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "ai": "7.0.172",
     "esbuild": "0.28.2",
     "eventsource": "5.1.5",
