@@ -53,7 +53,7 @@
     "@ag-ui/mastra": "2.0.2",
     "@ai-sdk/react": "4.0.176",
     "@hono/node-server": "1.19.19",
-    "@mastra/ai-sdk": "1.12.0",
+    "@mastra/ai-sdk": "1.12.1",
     "@mastra/core": "1.83.0",
     "@mastra/hono": "1.7.25",
     "@mastra/server": "1.83.0",
