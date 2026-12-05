@@ -59,7 +59,7 @@
     "@mastra/server": "1.83.0",
     "@neuron-core/iq-stream": "^0.1.0",
     "@types/node": "26.6.6",
-    "ai": "7.0.172",
+    "ai": "7.0.183",
     "esbuild": "0.28.2",
     "hono": "4.13.18",
     "playwright": "1.65.0",

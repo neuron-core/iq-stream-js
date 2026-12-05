@@ -93,7 +93,7 @@
     "@neuron-core/streaming": "0.3.0",
     "@rollup/plugin-node-resolve": "16.0.3",
     "@types/node": "26.6.6",
-    "ai": "7.0.172",
+    "ai": "7.0.183",
     "esbuild": "0.28.2",
     "eventsource": "5.1.5",
     "playwright": "1.65.0",
